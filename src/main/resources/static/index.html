@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>First Spring Boot Application</title>
+</head>
+<body>
+<form action="/add" method="POST">
+    <p>Let's add a customer.</p>
+    <div>
+        <label for="firstName">First name:</label>
+        <input name="firstName" id="firstName" value="Javed">
+    </div>
+    <div>
+        <label for="lastName">Last name:</label>
+        <input name="lastName" id="lastName" value="Khan">
+    </div>
+    <div>
+        <button>Add customer</button>
+    </div>
+</form>
+<p>Let's see a customer.</p>
+<form action="/list" method="GET">
+    <button>List customers</button>
+</form>
+</body>
+</html>
